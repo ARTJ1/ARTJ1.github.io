@@ -1,0 +1,122 @@
+{
+ "dualsense-sm": [
+  593,
+  390
+ ],
+ "dualsense": [
+  1187,
+  779
+ ],
+ "garland-live-sm": [
+  512,
+  384
+ ],
+ "garland-live": [
+  1024,
+  768
+ ],
+ "garland-sm": [
+  512,
+  384
+ ],
+ "garland": [
+  1024,
+  768
+ ],
+ "hunt-home-sm": [
+  700,
+  438
+ ],
+ "hunt-home": [
+  1400,
+  875
+ ],
+ "hunt-roll-sm": [
+  900,
+  562
+ ],
+ "hunt-roll": [
+  1800,
+  1125
+ ],
+ "icon-obs": [
+  160,
+  160
+ ],
+ "icon-wlmouse": [
+  160,
+  160
+ ],
+ "obs-hero-sm": [
+  900,
+  562
+ ],
+ "obs-hero": [
+  1800,
+  1125
+ ],
+ "obs-skin-1-sm": [
+  450,
+  254
+ ],
+ "obs-skin-1": [
+  900,
+  508
+ ],
+ "obs-skin-2-sm": [
+  450,
+  254
+ ],
+ "obs-skin-2": [
+  900,
+  508
+ ],
+ "obs-skin-3-sm": [
+  450,
+  254
+ ],
+ "obs-skin-3": [
+  900,
+  508
+ ],
+ "sartj-integrations-sm": [
+  800,
+  470
+ ],
+ "sartj-integrations": [
+  1600,
+  940
+ ],
+ "sartj-lights-sm": [
+  800,
+  470
+ ],
+ "sartj-lights": [
+  1600,
+  940
+ ],
+ "sartj-sound-sm": [
+  800,
+  470
+ ],
+ "sartj-sound": [
+  1600,
+  940
+ ],
+ "sartj-studio-sm": [
+  800,
+  470
+ ],
+ "sartj-studio": [
+  1600,
+  940
+ ],
+ "wlmouse-sm": [
+  632,
+  454
+ ],
+ "wlmouse": [
+  1264,
+  908
+ ]
+}
