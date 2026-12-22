@@ -18,12 +18,12 @@ export const site = {
     ru: "Разработчик игр, сайтов и программ для игроков",
   },
   description: {
-    en: "Artem Prosolenko (ARTJ1) — developer. Unity and Roku games, websites and free tools for players and streamers: OBS stats widget, DualSense Hub, WLMouse Hub, crosshair overlay.",
-    ru: "Артём Просоленко (ARTJ1) — разработчик. Игры на Unity и для Roku, сайты и бесплатные программы для игроков и стримеров: виджет статистики OBS, DualSense Hub, WLMouse Hub, прицел.",
+    en: "Artem Prosolenko (ARTJ1) — developer. Games for Roku, Fire TV and iPhone, websites and free tools for players and streamers: OBS stats widget, DualSense Hub, WLMouse Hub, crosshair overlay.",
+    ru: "Артём Просоленко (ARTJ1) — разработчик. Игры для Roku, Fire TV и iPhone, сайты и бесплатные программы для игроков и стримеров: виджет статистики OBS, DualSense Hub, WLMouse Hub, прицел.",
   },
   keywords: {
-    en: "Artem Prosolenko, ARTJ1, developer, portfolio, Unity developer, BrightScript, Roku games, OBS widget, DualSense Hub, WLMouse Hub, crosshair overlay, Hunt Showdown randomizer, Twitch extension",
-    ru: "Артём Просоленко, ARTJ1, разработчик, портфолио, разработчик Unity, BrightScript, игры для Roku, виджет OBS, DualSense Hub, WLMouse Hub, прицел, рандомайзер Hunt Showdown, расширение Twitch",
+    en: "Artem Prosolenko, ARTJ1, developer, portfolio, Unity developer, BrightScript, Roku games, Fire TV games, OBS widget, DualSense Hub, WLMouse Hub, crosshair overlay, Hunt Showdown randomizer, Twitch extension",
+    ru: "Артём Просоленко, ARTJ1, разработчик, портфолио, разработчик Unity, BrightScript, игры для Roku, игры для Fire TV, виджет OBS, DualSense Hub, WLMouse Hub, прицел, рандомайзер Hunt Showdown, расширение Twitch",
   },
 
   hero: {
@@ -38,11 +38,11 @@ export const site = {
   about: {
     paragraphs: {
       en: [
-        "Games and websites are my job. I make games in Unity, and in BrightScript for Roku TVs and players — quite a few of those by now. Everything else I have goes into tools for players and streamers — a crosshair of my own, a widget that keeps the score on stream by itself, apps for a gamepad and a mouse. I build each one the way I'd want it to be for myself.",
+        "Games and websites are my job. I've written about twenty games for Roku in BrightScript, then rebuilt half of them in Unity for Fire TV, and made two more for iPhone. The rest of my time goes into tools for players and streamers — a crosshair of my own, a widget that keeps the score on stream by itself, apps for a gamepad and a mouse. I build each one the way I'd want it to be for myself.",
         "I studied at an art school, and it still shows: in an interface nothing is too small for me. Spacing, colour, motion, the way a button answers a press — that's what makes a program feel good to use, not just work.",
       ],
       ru: [
-        "Игры и сайты — моя работа. Игры делаю на Unity, а для телевизоров и приставок Roku — на BrightScript, и таких набралось уже немало. Всё остальное время уходит на программы для игроков и стримеров: свой прицел, виджет, который сам ведёт счёт на стриме, приложения для геймпада и мыши. Каждую делаю такой, какой хотел бы видеть её сам.",
+        "Игры и сайты — моя работа. Для Roku я написал на BrightScript около двадцати игр, половину из них потом переписал на Unity для Fire TV, и ещё две сделал для iPhone. Всё остальное время уходит на программы для игроков и стримеров: свой прицел, виджет, который сам ведёт счёт на стриме, приложения для геймпада и мыши. Каждую делаю такой, какой хотел бы видеть её сам.",
         "Я учился в художественной школе, и это до сих пор видно: в интерфейсе для меня нет мелочей. Отступы, цвет, анимация, то, как кнопка отвечает на нажатие, — из этого и складывается ощущение, что программой приятно пользоваться, а не просто можно.",
       ],
     },
@@ -270,7 +270,7 @@ export const site = {
 
   // Skills in groups. `quiet: true` = "know a little", shown dimmer and left out of the search-engine data.
   skills: [
-    { title: { en: "Games", ru: "Игры" }, items: ["Unity", "C#", "BrightScript", "Roku"] },
+    { title: { en: "Games", ru: "Игры" }, items: ["Unity", "C#", "BrightScript", "Roku", "Fire TV", "iOS"] },
     { title: { en: "Desktop apps", ru: "Программы" }, items: ["C++", ".NET", "WPF", "Avalonia", "Win32", "USB HID"] },
     { title: { en: "Web", ru: "Веб" }, items: ["TypeScript", "JavaScript", "React", "Node.js", "Go", "PostgreSQL", "WebSocket"] },
     { title: { en: "Streaming", ru: "Стриминг" }, items: ["OBS", "libobs", "Lua", "Twitch API"] },
