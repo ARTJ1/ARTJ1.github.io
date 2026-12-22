@@ -83,7 +83,7 @@ function jsonLd(lang) {
         "@type": "Person", "@id": site.url + "#person",
         name: t(site.name, lang), alternateName: [t(site.name, lang === "en" ? "ru" : "en"), site.handle],
         jobTitle: t(site.role, lang), description: t(site.description, lang), url: site.url,
-        image: site.url + "assets/og.png", ...(email ? { email } : {}), sameAs, knowsAbout: site.stack,
+        image: site.url + "assets/og.png", ...(email ? { email } : {}), sameAs, knowsAbout: [...new Set(site.skills.filter((g) => !g.quiet).flatMap((g) => g.items.map((x) => (typeof x === "string" ? x : t(x, lang)))))],
       },
       {
         "@type": "ItemList", name: t(ui.projectsTitle, lang),
@@ -313,7 +313,7 @@ ${head(lang, { title, description: t(site.description, lang), path: abs(lang), p
         </div>
         <div class="panel">
           <h3>${esc(t(ui.stackTitle, lang))}</h3>
-          ${chips(site.stack, "chips chips--lg")}
+          <dl class="skills">${site.skills.map((g) => `<div${g.quiet ? ' class="is-quiet"' : ""}><dt>${esc(t(g.title, lang))}</dt><dd>${chips(g.items.map((x) => (typeof x === "string" ? x : t(x, lang))), "chips chips--lg")}</dd></div>`).join("")}</dl>
         </div>
       </div>
     </div>

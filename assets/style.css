@@ -252,3 +252,9 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
 @media (min-width: 901px) {
   .showcase:has(.features) .showcase__media { position: sticky; top: 120px; align-self: start; }
 }
+
+/* Skills in groups */
+.skills { margin: 0; display: grid; gap: 1.1rem; }
+.skills dt { margin-bottom: 0.5rem; font-size: 13px; color: var(--ink-2); }
+.skills dd { margin: 0; }
+.skills .is-quiet li { background: transparent; box-shadow: inset 0 0 0 1px var(--line-2); color: var(--ink-2); }
