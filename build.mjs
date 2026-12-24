@@ -77,7 +77,7 @@ function jsonLd(lang) {
       {
         "@type": "ProfilePage", "@id": abs(lang) + "#page", url: abs(lang),
         name: `${t(site.name, lang)} (${site.handle})`, description: t(site.description, lang), inLanguage: lang,
-        isPartOf: { "@id": site.url + "#website" }, dateModified: today, mainEntity: { "@id": site.url + "#person" },
+        isPartOf: { "@id": site.url + "#website" }, dateModified: now.toISOString().replace(/\.\d+Z$/, "+00:00"), mainEntity: { "@id": site.url + "#person" },
       },
       {
         "@type": "Person", "@id": site.url + "#person",
@@ -90,14 +90,13 @@ function jsonLd(lang) {
         itemListElement: site.projects.map((p, i) => ({
           "@type": "ListItem", position: i + 1,
           item: {
-            "@type": p.links.download ? "SoftwareApplication" : p.links.demo ? "WebApplication" : "CreativeWork",
+            // Not SoftwareApplication: Google reports an error for it unless there are real user ratings
+            "@type": "CreativeWork",
             name: t(p.title, lang),
             description: `${t(p.tagline, lang)} ${t(p.description, lang)}`,
             keywords: p.stack.join(", "),
             ...(p.shots?.main ? { image: `${site.url}assets/shots/${p.shots.main.src}.webp` } : {}),
-            ...(p.links.download ? { operatingSystem: "Windows", applicationCategory: "UtilitiesApplication", downloadUrl: p.links.download } : {}),
-            ...(p.links.demo && !p.links.download ? { applicationCategory: "GameApplication" } : {}),
-            ...(p.links.download || p.links.demo ? { offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } } : {}),
+            ...(p.links.download || p.links.demo ? { isAccessibleForFree: true } : {}),
             ...(p.links.demo || p.links.repo ? { url: p.links.demo || p.links.repo } : {}),
             author: { "@id": site.url + "#person" },
           },
